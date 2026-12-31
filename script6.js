@@ -1,11 +1,8 @@
 function add(a,b){
     return a+b;
 }
-
 function sub(a,b){
-   return a-b;
-    
-    
+   return a-b;  
 }
 
 function multi(a,b){
@@ -18,7 +15,6 @@ function div(a,b){
     }
     return a/b;
 }
-
 console.log("Addition:", add(2, 3));
 console.log("Subtraction:", sub(2, 3));
 console.log("Multiplication:", multi(2, 3));
