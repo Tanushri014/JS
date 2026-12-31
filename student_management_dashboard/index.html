@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Management Dashboard</h1>
+            <p>Manage student records efficiently</p>
+        </header>
+
+        <!-- Add Student Button -->
+
+        <div class="top-section">
+            <button id="addButton">+ Add Student</button>
+            <button id="fetchButton">Fetch Sample Students</button>
+        </div>
+
+        <!-- Student Form -->
+
+        <form id="studentForm" style="display:none;">
+
+            <h2 id="formTitle">Student Details</h2>
+
+            <div class="form-group">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter student name">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="rollNo">Roll Number</label>
+                <input type="number" id="rollNo" placeholder="Enter roll number">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="department">Department</label>
+                <input type="text" id="department" placeholder="Enter department">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="percentage">Percentage</label>
+                <input type="number" id="percentage" min="0" max="100"
+                    placeholder="Enter percentage">
+
+            </div>
+
+            <span id="msg"></span>
+
+            <button type="submit" id="submitButton">Submit</button>
+
+            <button type="button" id="cancelButton">Cancel</button>
+
+        </form>
+
+        <!-- Loading Message -->
+
+        <p id="loading" style="display:none;">Loading student data...</p>
+
+        <!-- Student List -->
+
+        <section class="student-section">
+
+            <h2>Student List</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Percentage</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="emptyMessage">No student records available.</p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
