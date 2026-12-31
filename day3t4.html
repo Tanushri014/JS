@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">   <title>Event Handling Demonstration</title>
+
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 30px;
+    }
+
+    button, input, select {
+        padding: 8px;
+        margin: 10px;
+    }
+
+    .box {
+        height: 100px;
+        width: 200px;
+        background-color: lightblue;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #messages {
+        background-color: lightyellow;
+        padding: 15px;
+        margin-top: 20px;
+        border: 1px solid grey;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+
+<h1>JavaScript Event Handling</h1>
+
+<!-- 1. Click Event -->
+<button id="clickBtn">Click Me</button>
+
+<br>
+
+<!-- 2. Double Click Event -->
+<button id="dblClickBtn">Double Click Me</button>
+
+<br>
+
+<!-- 3 & 4. Mouseover and Mouseout -->
+<div class="box" id="mouseBox">
+    Hover Over Me
+</div>
+
+<!-- 5 & 6. Keydown and Keyup -->
+<label>Enter Text:</label>
+<input type="text" id="textInput" placeholder="Type something">
+
+<br>
+
+<!-- 7. Change Event -->
+<label>Select Course:</label>
+
+<select id="course">
+    <option value="">Select Course</option>
+    <option value="Java">Java</option>
+    <option value="Python">Python</option>
+    <option value="JavaScript">JavaScript</option>
+</select>
+
+<br>
+
+<!-- 8. Submit Event -->
+<form id="myForm">
+
+    <input type="text" id="username" placeholder="Enter your name" required>
+
+    <button type="submit">Submit Form</button>
+
+</form>
+
+<!-- 9 & 10. Focus and Blur -->
+<label>Focus and Blur:</label>
+
+<input type="text" id="focusInput" placeholder="Click here">
+
+<!-- Display Messages -->
+<h2>Event Messages</h2>
+
+<div id="messages">
+    <p>Event messages will appear here.</p>
+</div>
+
+<script src="day3t4.js"></script>
+
+
+</body>
+
+</html>
