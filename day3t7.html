@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Download Simulator</title>
+   <style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+.container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+#status {
+    margin-top: 25px;
+}
+   </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>File Download Simulator</h2>
+
+        <button onclick="downloadFile()">Download File</button>
+
+        <h3 id="status">Click the button to download.</h3>
+
+    </div>
+
+    <script src="day3t7.js"></script>
+
+</body>
+</html>
