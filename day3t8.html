@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products using Async Await</title>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+#productContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 220px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 8px gray;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+#error {
+    color: red;
+}
+</style>
+</head>
+<body>
+
+    <h1>Product List</h1>
+
+    <h3 id="loading">Loading products...</h3>
+
+    <p id="error"></p>
+
+    <div id="productContainer"></div>
+
+    <script src="day3h7.js"></script>
+
+</body>
+</html>
